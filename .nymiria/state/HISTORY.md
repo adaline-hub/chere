@@ -371,3 +371,10 @@
 **Decisions:** ship when you push
 
 ---
+## 2026-06-18T07:09:28.906Z — claude
+**Summary:** Discussed: i like the "create your own gift on Chere" prompt in the ren…; Two clean commits pushed. Here's what each did:; what’s the exact prompt that i should send to sonnet to exec…; what’s the exact prompt that i should send to sonnet to exec…; ⏺ Done. Here's what was added:
+**Duration:** 5 min
+**Files Changed:** src/lib/supabase/client.ts, src/lib/supabase/server.ts, src/lib/recipes/types.ts, src/lib/recipes/queries.ts, src/components/tribute/RecipeBookRenderer.tsx, src/app/api/recipes/claim/route.ts, src/components/.../StepHeader.tsx, src/app/(protected)/create/page.tsx, src/hooks/useAutoSave.ts, src/middleware.ts, src/app/(auth)/login/page.tsx, src/proxy.ts, src/lib/mock/tribute-data.ts, src/components/creation/WizardStepIndicator.tsx, src/components/creation/PreviewStep.tsx
+**Decisions:** ship when you push
+
+---
