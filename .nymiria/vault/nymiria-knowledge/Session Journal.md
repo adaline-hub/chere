@@ -4297,3 +4297,33 @@ Discussed: i like the "create your own gift on Chere" prompt in the ren…; Two 
 - read the Next docs for this task — but do not introduce any new framework calls.
 
 ---
+
+## June 30, 2026
+
+Discussed: i see the bar now. can you make it longer and show what each…; commited and deployed?; yes commit and deploy; Commit and deploy all tracked changes currently in the repo; PROMPT — Remove redundant "← Back" button from /create wizar…
+
+**Decisions:**
+- keep them somewhere safe."
+
+**Files touched:**
+- `src/components/creation/WizardStepIndicator.tsx`
+- `src/app/(protected)/create/page.tsx`
+- `src/stores/creation-store.ts`
+- `src/components/creation/RecipeBookCoverStep.tsx`
+- `src/components/creation/PhotoUploader.tsx`
+- `src/hooks/useAutoSave.ts`
+- `src/app/api/recipes/upload-cover/route.ts`
+- `src/components/tribute/RecipeBookRenderer.tsx`
+- `src/lib/recipes/comments.ts`
+- `src/lib/recipes/queries.ts`
+
+**Next steps:**
+- be able to leave a comment
+- do the same for consistency.
+- attribute themselves on their own book.
+- branch on outputFormat:
+- feel like a gentle sign-off, not an ad
+- become a soft acquisition surface —
+- read as a gentle sign-off, not a mid-content
+
+---

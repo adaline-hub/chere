@@ -378,3 +378,10 @@
 **Decisions:** ship when you push
 
 ---
+## 2026-06-30T04:28:01.732Z — codex
+**Summary:** Discussed: i see the bar now. can you make it longer and show what each…; commited and deployed?; yes commit and deploy; Commit and deploy all tracked changes currently in the repo; PROMPT — Remove redundant "← Back" button from /create wizar…
+**Duration:** 5 min
+**Files Changed:** src/components/creation/WizardStepIndicator.tsx, src/app/(protected)/create/page.tsx, src/stores/creation-store.ts, src/components/creation/RecipeBookCoverStep.tsx, src/components/creation/PhotoUploader.tsx, src/hooks/useAutoSave.ts, src/app/api/recipes/upload-cover/route.ts, src/components/tribute/RecipeBookRenderer.tsx, src/lib/recipes/comments.ts, src/lib/recipes/queries.ts, src/app/api/recipes/create/route.ts, src/lib/recipes/types.ts, src/components/creation/CustomizeStep.tsx, src/components/creation/StepHeader.tsx, src/lib/supabase/client.ts
+**Decisions:** keep them somewhere safe."
+
+---
