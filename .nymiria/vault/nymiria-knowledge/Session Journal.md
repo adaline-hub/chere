@@ -4327,3 +4327,36 @@ Discussed: i see the bar now. can you make it longer and show what each…; comm
 - read as a gentle sign-off, not a mid-content
 
 ---
+
+## November 8, 2026
+
+Discussed: what’s the exact prompt that i should send to sonnet to exec…; what’s the exact prompt that i should send to sonnet to exec…; ⏺ Done. Here's what was added:; yes; Let me read the renderer and find the create-flow route firs…
+
+**Decisions:**
+- ship when you push
+
+**Files touched:**
+- `src/app/api/recipes/claim/route.ts`
+- `src/lib/supabase/client.ts`
+- `src/lib/supabase/server.ts`
+- `src/lib/recipes/types.ts`
+- `src/lib/recipes/queries.ts`
+- `src/components/tribute/RecipeBookRenderer.tsx`
+- `src/components/.../StepHeader.tsx`
+- `src/app/(protected)/create/page.tsx`
+- `src/hooks/useAutoSave.ts`
+- `src/middleware.ts`
+
+**Next steps:**
+- send to sonnet to execute?
+- run anything. If you're starting fresh on another machine or want to re-run it c
+- become a soft acquisition surface —
+- read as a gentle sign-off, not a mid-content
+- cover that too.
+- add the gate.
+- exist. The one catch: `server.ts`'s `createClient()` uses `next/headers cookies(
+- check whether the transcripts (the day-one accessibility requirement) are ever d
+- read the Next docs for this task — but do not introduce any new framework calls.
+- work on still?
+
+---
